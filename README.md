@@ -4,6 +4,11 @@
 
 ![Preview de viana-barber](./docs/preview.png)
 
+| Catálogo de Serviços | Planos Mensais & Conversão WhatsApp |
+| :---: | :---: |
+| ![Catálogo de Serviços](./docs/preview-2.png) | ![Planos Mensais & Conversão WhatsApp](./docs/preview-3.png) |
+
+
 Site institucional e página de conversão para a barbearia **Viana Barber**, construído em **Next.js 14 (App Router) + TypeScript + Tailwind CSS**.
 
 ## O que é
