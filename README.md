@@ -1,5 +1,9 @@
 # Viana Barber — Landing Page
 
+**Demo online:** [viana-barber.vercel.app](https://viana-barber.vercel.app)
+
+![Preview de viana-barber](./docs/preview.png)
+
 Site institucional e página de conversão para a barbearia **Viana Barber**, construído em **Next.js 14 (App Router) + TypeScript + Tailwind CSS**.
 
 ## O que é
@@ -27,8 +31,8 @@ Muitas barbearias dependem apenas do perfil no Instagram, o que dificulta para o
 ### Instalação e execução local
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/vnz1nx/VIANA-BARBER.git
-cd VIANA-BARBER
+git clone https://github.com/vnz1nx/viana-barber.git
+cd viana-barber
 
 # 2. Instalar dependências
 npm install
@@ -52,3 +56,9 @@ Para atualizar telefone, WhatsApp, endereço, horários, serviços ou valores do
 - **Framework:** Next.js 14 (App Router), React 18, TypeScript
 - **Estilização:** Tailwind CSS, PostCSS
 - **Deploy:** Pronto para publicação direta na Vercel
+
+## Decisões Técnicas & Aprendizados
+
+- **Dados isolados em um único módulo tipado (`src/lib/data.ts`):** separar conteúdo comercial (serviços, planos, WhatsApp, horários) dos componentes React permite atualizar preços e campanhas sem risco de quebrar o layout.
+- **Next.js App Router + geração estática:** a landing page é 100% pré-renderizada como conteúdo estático (`○ Static`), garantindo carregamento imediato no 4G onde a maioria dos clientes da barbearia acessa pelo Instagram.
+- **Conversão com atrito mínimo:** o botão flutuante (`StickyWhats`) já abre o WhatsApp com mensagem pré-preenchida, reduzindo etapas entre ver o preço e marcar horário.
