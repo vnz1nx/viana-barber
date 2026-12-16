@@ -1,62 +1,54 @@
-# Viana Barber — Next.js
+# Viana Barber — Landing Page
 
-Landing page da Viana Barber, em **Next.js 14 (App Router) + TypeScript + Tailwind CSS**.
+Site institucional e página de conversão para a barbearia **Viana Barber**, construído em **Next.js 14 (App Router) + TypeScript + Tailwind CSS**.
 
-## Estrutura
+## O que é
 
-```
-next/
-├── public/
-│   └── assets/
-│       └── logo-viana-barber.png        # logo oficial
-├── src/
-│   ├── app/
-│   │   ├── layout.tsx                   # fonts + metadata
-│   │   ├── page.tsx                     # composição da landing
-│   │   └── globals.css                  # tokens + tailwind
-│   ├── components/
-│   │   ├── Nav.tsx
-│   │   ├── MobileMenu.tsx
-│   │   ├── Hero.tsx
-│   │   ├── Marquee.tsx
-│   │   ├── Sobre.tsx
-│   │   ├── Estilo.tsx
-│   │   ├── Servicos.tsx
-│   │   ├── Planos.tsx
-│   │   ├── Galeria.tsx
-│   │   ├── CTAStrip.tsx
-│   │   ├── Contato.tsx
-│   │   ├── Footer.tsx
-│   │   ├── StickyWhats.tsx
-│   │   ├── PhotoSlot.tsx
-│   │   └── icons.tsx
-│   └── lib/
-│       └── data.ts                      # 🔧 TODOS os dados editáveis
-└── package.json
-```
+Uma landing page moderna, responsiva e de carregamento rápido, projetada para apresentar a marca, os serviços, os planos mensais de assinatura e direcionar clientes diretamente para o agendamento via WhatsApp.
 
-## Como rodar
+## Qual necessidade atende
 
+Muitas barbearias dependem apenas do perfil no Instagram, o que dificulta para o cliente encontrar rapidamente tabela de preços, planos recorrentes, horário de funcionamento, endereço e link direto de agendamento. O projeto atende a essa necessidade centralizando todas as informações comerciais em uma página profissional otimizada para dispositivos móveis e pronta para publicação na Vercel.
+
+## O que oferece
+
+- **Navegação responsiva (`Nav`, `MobileMenu`):** menu fixo para desktop e menu dedicado para celular.
+- **Hero e posicionamento da marca (`Hero`, `Sobre`):** apresentação visual da barbearia e dos 4 pilares de atendimento (*Cuidado, Presença, Identidade e Acabamento*).
+- **Catálogo de serviços com preços (`Servicos`):** listagem clara de cortes, barba na máquina/navalha, sobrancelha, luzes, nevou, pigmentação e hidratação.
+- **Planos mensais recorrentes (`Planos`):** comparativo de assinaturas (*Plano Barba, Cortes, Luxo e Prime*) com destaque visual para os planos recomendados.
+- **Conversão direta no WhatsApp (`CTAStrip`, `StickyWhats`, `Contato`):** botões de chamada para ação e botão flutuante com mensagem pré-preenchida, além de endereço, horário e link para o Instagram (`@viana.barber__`).
+- **Configuração centralizada (`src/lib/data.ts`):** todos os dados editáveis (WhatsApp, endereço, horários, preços, planos e imagens) concentrados em um único arquivo TypeScript.
+
+## Como usar
+
+### Requisitos
+- **Node.js 18+** e **npm**
+
+### Instalação e execução local
 ```bash
-cd next
+# 1. Clonar o repositório
+git clone https://github.com/vnz1nx/VIANA-BARBER.git
+cd VIANA-BARBER
+
+# 2. Instalar dependências
 npm install
+
+# 3. Iniciar servidor de desenvolvimento
 npm run dev
 ```
 
-Abra <http://localhost:3000>.
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-## 🔧 O que substituir antes de publicar
+### Build de produção
+```bash
+npm run build
+npm start
+```
 
-Tudo está centralizado em **`src/lib/data.ts`**:
+### Personalização dos dados
+Para atualizar telefone, WhatsApp, endereço, horários, serviços ou valores dos planos, edite apenas o arquivo **`src/lib/data.ts`**.
 
-| Campo                     | Onde fica                           | Estado atual          |
-| ------------------------- | ----------------------------------- | --------------------- |
-| WhatsApp (formato intl.)  | `BRAND.whatsapp`                    | `WHATSAPP_REAL_AQUI`  |
-| Telefone exibido          | `BRAND.phone`                       | `WHATSAPP_REAL_AQUI`  |
-| Endereço                  | `BRAND.address`                     | `ENDERECO_REAL_AQUI`  |
-| Horário                   | `BRAND.hours`                       | `HORARIO_REAL_AQUI`   |
-| Preços dos serviços       | `SERVICES[].price`                  | `"Consultar"`         |
-| Preços dos planos         | `PLANS[].price`                     | `"VALOR_AQUI"`        |
-| Fotos da galeria/hero     | `GALLERY[].src` + `PhotoSlot` slots | `null` (placeholder)  |
-
-Instagram (`@viana.barber__`) é o único dado real já preenchido.
+### Stack principal
+- **Framework:** Next.js 14 (App Router), React 18, TypeScript
+- **Estilização:** Tailwind CSS, PostCSS
+- **Deploy:** Pronto para publicação direta na Vercel
